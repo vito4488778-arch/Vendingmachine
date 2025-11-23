@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		EA8BC64D2ED2FB490038A887 /* Vendormachine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vendormachine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA8BC64D2ED2FB490038A887 /* Vendingmachine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vendingmachine.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EA8BC64F2ED2FB490038A887 /* Vendormachine */ = {
+		EA8BC64F2ED2FB490038A887 /* Vendingmachine */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Vendormachine;
+			path = Vendingmachine;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		EA8BC6442ED2FB490038A887 = {
 			isa = PBXGroup;
 			children = (
-				EA8BC64F2ED2FB490038A887 /* Vendormachine */,
+				EA8BC64F2ED2FB490038A887 /* Vendingmachine */,
 				EA8BC64E2ED2FB490038A887 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		EA8BC64E2ED2FB490038A887 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EA8BC64D2ED2FB490038A887 /* Vendormachine.app */,
+				EA8BC64D2ED2FB490038A887 /* Vendingmachine.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		EA8BC64C2ED2FB490038A887 /* Vendormachine */ = {
+		EA8BC64C2ED2FB490038A887 /* Vendingmachine */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EA8BC6582ED2FB4A0038A887 /* Build configuration list for PBXNativeTarget "Vendormachine" */;
+			buildConfigurationList = EA8BC6582ED2FB4A0038A887 /* Build configuration list for PBXNativeTarget "Vendingmachine" */;
 			buildPhases = (
 				EA8BC6492ED2FB490038A887 /* Sources */,
 				EA8BC64A2ED2FB490038A887 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				EA8BC64F2ED2FB490038A887 /* Vendormachine */,
+				EA8BC64F2ED2FB490038A887 /* Vendingmachine */,
 			);
-			name = Vendormachine;
+			name = Vendingmachine;
 			packageProductDependencies = (
 			);
 			productName = Vendormachine;
-			productReference = EA8BC64D2ED2FB490038A887 /* Vendormachine.app */;
+			productReference = EA8BC64D2ED2FB490038A887 /* Vendingmachine.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = EA8BC6482ED2FB490038A887 /* Build configuration list for PBXProject "Vendormachine" */;
+			buildConfigurationList = EA8BC6482ED2FB490038A887 /* Build configuration list for PBXProject "Vendingmachine" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				EA8BC64C2ED2FB490038A887 /* Vendormachine */,
+				EA8BC64C2ED2FB490038A887 /* Vendingmachine */,
 			);
 		};
 /* End PBXProject section */
@@ -309,7 +309,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EA8BC6482ED2FB490038A887 /* Build configuration list for PBXProject "Vendormachine" */ = {
+		EA8BC6482ED2FB490038A887 /* Build configuration list for PBXProject "Vendingmachine" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EA8BC6562ED2FB4A0038A887 /* Debug */,
@@ -318,7 +318,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EA8BC6582ED2FB4A0038A887 /* Build configuration list for PBXNativeTarget "Vendormachine" */ = {
+		EA8BC6582ED2FB4A0038A887 /* Build configuration list for PBXNativeTarget "Vendingmachine" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EA8BC6592ED2FB4A0038A887 /* Debug */,
